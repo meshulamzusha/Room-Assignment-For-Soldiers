@@ -1,4 +1,4 @@
-from room.base_room import BaseRoom
+from classes.room.base_room import BaseRoom
 
 
 class SimpleRoom(BaseRoom):
