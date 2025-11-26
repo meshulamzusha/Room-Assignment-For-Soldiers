@@ -5,7 +5,7 @@ class BaseDorm:
         self.beds_per_room = beds_per_room
         self.total_beds = self.num_rooms * self.beds_per_room
         self._occupied_beds = 0
-        self._available_beds = self.total_beds - self._occupied_beds
+        self._available_beds = self.total_beds - self._occupied_bed
 
 
     @property
@@ -15,7 +15,7 @@ class BaseDorm:
 
     @occupied_beds.setter
     def occupied_beds(self, amount) -> None:
-        if self.total_beds > (self._occupied_beds + amount) > 0:
+        if self.total_beds >= (self._occupied_beds + amount) >= 0:
             self._occupied_beds += amount
 
 
