@@ -28,3 +28,13 @@ class BaseDorm:
     def available_beds(self, amount) -> None:
         if self.total_beds > (self._available_beds + amount) >= 0:
             self._available_beds += amount
+
+
+    def get_available_rooms(self) -> int:
+        available_rooms = 0
+
+        for room in self.rooms:
+            if room.available_beds > 0:
+                available_rooms += 1
+
+        return  available_rooms
