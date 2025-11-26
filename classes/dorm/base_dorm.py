@@ -1,11 +1,12 @@
 class BaseDorm:
-    def __init__(self, num_rooms: int, beds_per_room: int) -> None:
+    def __init__(self, num_rooms: int, beds_per_room: int, name: str) -> None:
         self.rooms = []
         self.num_rooms = num_rooms
         self.beds_per_room = beds_per_room
         self.total_beds = self.num_rooms * self.beds_per_room
         self._occupied_beds = 0
-        self._available_beds = self.total_beds - self._occupied_bed
+        self._available_beds = self.total_beds - self._occupied_beds
+        self.name = name
 
 
     @property

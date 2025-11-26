@@ -4,7 +4,7 @@ from classes.room.simple_room import SimpleRoom
 
 class ShevatHashibolimDorm(BaseDorm):
     def __init__(self, name: str) -> None:
-        super().__init__(10, 8)
+        super().__init__(10, 8, name)
         self.name = name
 
         for i in range(self.num_rooms):
